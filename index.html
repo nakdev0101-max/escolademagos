@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Escola de Magos — Magia Angelical e Goetia</title>
+<meta name="description" content="Escola de Magos: tarot, runas de Hécate, rituais de Goetia e magia angelical cerimonial.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#inicio" class="logo">ESCOLA DE MAGOS</a>
+    <ul>
+      <li><a href="#quem-sou">Quem sou eu</a></li>
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="inicio">
+  <div class="wrap">
+    <div class="moons">☽ ✦ ☾</div>
+    <h1>ESCOLA DE MAGOS</h1>
+    <div class="sub">Magia Angelical • Goetia • Tarot</div>
+    <p class="lead">Magia cerimonial sob a luz dos anjos e a chave de Hécate, senhora das encruzilhadas.</p>
+    <a href="#servicos" class="btn solid">VER SERVIÇOS</a>
+    <div class="divider" style="margin-top:34px">✧ ✦ ✧</div>
+  </div>
+</header>
+
+<section id="quem-sou">
+  <div class="wrap">
+    <div class="title"><h2>Quem Sou Eu</h2><div class="divider">✦ ☾ ✦</div></div>
+    <div class="about">
+      <div class="photo"><img src="wesley.jpg" alt="Wesley, mago da Escola de Magos"></div>
+      <div>
+        <p>Me chamo <strong>Wesley</strong>, sou mago há <strong>5 anos</strong> e venho de Santa Catarina. Pratico <strong>Goetia</strong>, <strong>magia angelical</strong> e <strong>tiragem de cartas</strong>.</p>
+        <p>Tenho um canal no YouTube, a <em>Escola de Magos</em>, e sou conhecido na comunidade há algum tempo. Cultuo <strong>Hécate</strong>, mas o meu foco é a <strong>magia cerimonial</strong>.</p>
+        <div class="tags"><span>GOETIA</span><span>MAGIA ANGELICAL</span><span>TAROT</span><span>HÉCATE</span><span>SANTA CATARINA</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="servicos" style="background:linear-gradient(180deg,transparent,#0a0f2288,transparent)">
+  <div class="wrap">
+    <div class="title"><h2>Serviços</h2><div class="divider">✦ ✦ ✦</div></div>
+
+    <div class="group">
+      <h3>☾ Tiragem de Tarot ☽</h3>
+      <div class="grid" id="g-tarot"></div>
+    </div>
+    <div class="group">
+      <h3>☾ Oráculos ☽</h3>
+      <div class="grid" id="g-oraculos"></div>
+    </div>
+    <div class="group">
+      <h3>☾ Rituais ☽</h3>
+      <div class="grid" id="g-rituais"></div>
+    </div>
+  </div>
+</section>
+
+<section id="contato">
+  <div class="wrap">
+    <div class="title"><h2>Contato e Redes</h2><div class="divider">✧ ☾ ✧</div></div>
+    <div class="social">
+      <a id="lnk-wa" target="_blank" rel="noopener">WHATSAPP</a>
+      <a id="lnk-yt" target="_blank" rel="noopener">YOUTUBE</a>
+      <a id="lnk-ig" target="_blank" rel="noopener">INSTAGRAM</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="moons" style="font-size:1.4rem">☽ ✦ ☾</div>
+  <p>© Escola de Magos — Wesley • Santa Catarina, Brasil</p>
+  <p style="font-size:.85rem;margin-top:6px">As práticas mágico-espirituais não garantem resultado específico e não substituem acompanhamento médico, psicológico, jurídico ou financeiro.</p>
+</footer>
+
+<a class="wa-float" id="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp">✆</a>
+
+<div class="overlay" id="overlay">
+  <div class="modal" role="dialog" aria-modal="true">
+    <button class="close" id="close" aria-label="Fechar">×</button>
+    <h3 id="m-title"></h3>
+    <div class="price" id="m-price"></div>
+    <p id="m-desc"></p>
+    <label for="f-nome">SEU NOME COMPLETO</label>
+    <input type="text" id="f-nome" autocomplete="name">
+    <div id="m-nasc" style="display:none">
+      <label for="f-nasc">DATA DE NASCIMENTO</label>
+      <input type="date" id="f-nasc">
+    </div>
+    <label class="check"><input type="checkbox" id="m-ok"><span>Entendi que o valor remunera a realização do serviço, e não a garantia de um resultado específico. Vou seguir para o WhatsApp para combinar os detalhes.</span></label>
+    <div class="err" id="m-err"></div>
+    <div class="actions">
+      <button class="btn solid" id="m-confirm">CONFIRMAR SERVIÇO</button>
+      <button class="btn" id="m-cancel">CANCELAR</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
